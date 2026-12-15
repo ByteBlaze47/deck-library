@@ -1,0 +1,227 @@
+#lang: en -> es
+Spanish Course A1::01. Greetings and farewells::Words | hola | hello |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | adiós | goodbye |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | buenos días | good morning |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | buenas tardes | good afternoon |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | buenas noches | good night |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | hasta luego | see you later |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | hasta mañana | see you tomorrow |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | hasta pronto | see you soon |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | bienvenido | welcome |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | bienvenida | welcome (to a woman) |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | qué tal | how are things |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | muy bien | very well |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | gracias | thank you |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | de nada | you're welcome |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | perdón | excuse me / sorry |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | señor | sir / mister |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | señora | madam / mrs |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | señorita | miss |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | encantado | pleased to meet you (man) |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Words | encantada | pleased to meet you (woman) |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Phrases | ¡Hola! ¿Cómo estás? | Hello! How are you? |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Phrases | Buenos días, señor López. | Good morning, Mr. López. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Phrases | Buenas tardes, ¿qué tal? | Good afternoon, how are things? |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Phrases | Hasta luego, ¡que vaya bien! | See you later, take care! |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Phrases | Buenas noches y hasta mañana. | Good night and see you tomorrow. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Phrases | Mucho gusto, señora. | Nice to meet you, madam. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Phrases | ¿Cómo te va? | How's it going? |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Phrases | Estoy muy bien, gracias. | I'm very well, thank you. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Phrases | Hasta pronto, amigos. | See you soon, friends. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::01. Greetings and farewells::Phrases | Bienvenidos a la clase. | Welcome to the class. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | nombre | name |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | apellido | surname |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | edad | age |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | años | years |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | nacionalidad | nationality |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | país | country |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | ciudad | city |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | estudiante | student |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | profesor | teacher |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | amigo | friend (male) |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | amiga | friend (female) |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | familia | family |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | hermano | brother |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | hermana | sister |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | padre | father |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | madre | mother |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | vivir | to live |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | llamarse | to be called |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | ser | to be |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Words | tener | to have |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Phrases | Me llamo Carlos. | My name is Carlos. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Phrases | Soy de España. | I am from Spain. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Phrases | Tengo veinte años. | I am twenty years old. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Phrases | Vivo en Madrid. | I live in Madrid. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Phrases | Soy estudiante. | I am a student. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Phrases | Este es mi hermano. | This is my brother. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Phrases | Ella es mi amiga Ana. | She is my friend Ana. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Phrases | ¿Cómo te llamas? | What is your name? |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Phrases | ¿De dónde eres? | Where are you from? |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::02. Introducing yourself::Phrases | Mucho gusto en conocerte. | Nice to meet you. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | la dirección | address |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | el teléfono | telephone |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | el correo electrónico | email |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | el código postal | postcode |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | la calle | street |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | el barrio | neighbourhood |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | la firma | signature |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | el formulario | form |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | el pasaporte | passport |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | el documento | document |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | el idioma | language |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | el trabajo | job |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | la profesión | profession |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | soltero | single (not married) |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | casado | married |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | la fecha de nacimiento | date of birth |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | el lugar de nacimiento | place of birth |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | el apodo | nickname |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | el piso | flat |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | el estado civil | marital status |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | ¿Cuál es tu dirección? | What is your address? |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Este es mi número de teléfono. | This is my phone number. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | ¿Cuál es tu correo electrónico? | What is your email? |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | ¿Dónde trabajas? | Where do you work? |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Yo trabajo en un hospital. | I work in a hospital. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | ¿Qué idiomas hablas? | Which languages do you speak? |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Hablo inglés y un poco de español. | I speak English and a little Spanish. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Estoy casado. | I am married. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Aquí está mi pasaporte. | Here is my passport. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Firme aquí, por favor. | Sign here, please. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Grammar | Yo hablo español. | I speak Spanish. |  |  |  |  |  |  |  |  | The singular subject pronouns are yo (I), tú (informal you), usted (formal you), él (he) and ella (she). The plural subject pronouns are nosotros or nosotras (we), vosotros or vosotras (informal you, used mainly in Spain), ustedes (you), ellos and ellas (they). Spanish often leaves out the subject pronoun because the verb ending shows who is acting, so pronouns are mostly used for clarity, contrast or emphasis. Usted and ustedes mean 'you', but they take the same verb forms as él, ella, ellos and ellas. Use nosotros, vosotros and ellos for all-male or mixed groups, and nosotras, vosotras and ellas for all-female groups. | en | es
+Spanish Course A1::03. Personal details::Grammar | Tú trabajas en un banco. | You work in a bank. |  |  |  |  |  |  |  |  | The singular subject pronouns are yo (I), tú (informal you), usted (formal you), él (he) and ella (she). The plural subject pronouns are nosotros or nosotras (we), vosotros or vosotras (informal you, used mainly in Spain), ustedes (you), ellos and ellas (they). Spanish often leaves out the subject pronoun because the verb ending shows who is acting, so pronouns are mostly used for clarity, contrast or emphasis. Usted and ustedes mean 'you', but they take the same verb forms as él, ella, ellos and ellas. Use nosotros, vosotros and ellos for all-male or mixed groups, and nosotras, vosotras and ellas for all-female groups. | en | es
+Spanish Course A1::03. Personal details::Grammar | Él está casado. | He is married. |  |  |  |  |  |  |  |  | The singular subject pronouns are yo (I), tú (informal you), usted (formal you), él (he) and ella (she). The plural subject pronouns are nosotros or nosotras (we), vosotros or vosotras (informal you, used mainly in Spain), ustedes (you), ellos and ellas (they). Spanish often leaves out the subject pronoun because the verb ending shows who is acting, so pronouns are mostly used for clarity, contrast or emphasis. Usted and ustedes mean 'you', but they take the same verb forms as él, ella, ellos and ellas. Use nosotros, vosotros and ellos for all-male or mixed groups, and nosotras, vosotras and ellas for all-female groups. | en | es
+Spanish Course A1::03. Personal details::Grammar | Ella habla inglés. | She speaks English. |  |  |  |  |  |  |  |  | The singular subject pronouns are yo (I), tú (informal you), usted (formal you), él (he) and ella (she). The plural subject pronouns are nosotros or nosotras (we), vosotros or vosotras (informal you, used mainly in Spain), ustedes (you), ellos and ellas (they). Spanish often leaves out the subject pronoun because the verb ending shows who is acting, so pronouns are mostly used for clarity, contrast or emphasis. Usted and ustedes mean 'you', but they take the same verb forms as él, ella, ellos and ellas. Use nosotros, vosotros and ellos for all-male or mixed groups, and nosotras, vosotras and ellas for all-female groups. | en | es
+Spanish Course A1::03. Personal details::Grammar | Usted firma aquí. | You sign here. |  |  |  |  |  |  |  |  | The singular subject pronouns are yo (I), tú (informal you), usted (formal you), él (he) and ella (she). The plural subject pronouns are nosotros or nosotras (we), vosotros or vosotras (informal you, used mainly in Spain), ustedes (you), ellos and ellas (they). Spanish often leaves out the subject pronoun because the verb ending shows who is acting, so pronouns are mostly used for clarity, contrast or emphasis. Usted and ustedes mean 'you', but they take the same verb forms as él, ella, ellos and ellas. Use nosotros, vosotros and ellos for all-male or mixed groups, and nosotras, vosotras and ellas for all-female groups. | en | es
+Spanish Course A1::03. Personal details::Grammar | Nosotros estudiamos español. | We study Spanish. |  |  |  |  |  |  |  |  | The singular subject pronouns are yo (I), tú (informal you), usted (formal you), él (he) and ella (she). The plural subject pronouns are nosotros or nosotras (we), vosotros or vosotras (informal you, used mainly in Spain), ustedes (you), ellos and ellas (they). Spanish often leaves out the subject pronoun because the verb ending shows who is acting, so pronouns are mostly used for clarity, contrast or emphasis. Usted and ustedes mean 'you', but they take the same verb forms as él, ella, ellos and ellas. Use nosotros, vosotros and ellos for all-male or mixed groups, and nosotras, vosotras and ellas for all-female groups. | en | es
+Spanish Course A1::03. Personal details::Grammar | Ellas trabajan en una tienda. | They work in a shop. |  |  |  |  |  |  |  |  | The singular subject pronouns are yo (I), tú (informal you), usted (formal you), él (he) and ella (she). The plural subject pronouns are nosotros or nosotras (we), vosotros or vosotras (informal you, used mainly in Spain), ustedes (you), ellos and ellas (they). Spanish often leaves out the subject pronoun because the verb ending shows who is acting, so pronouns are mostly used for clarity, contrast or emphasis. Usted and ustedes mean 'you', but they take the same verb forms as él, ella, ellos and ellas. Use nosotros, vosotros and ellos for all-male or mixed groups, and nosotras, vosotras and ellas for all-female groups. | en | es
+Spanish Course A1::03. Personal details::Grammar | ¿Ustedes hablan francés? | Do you speak French? |  |  |  |  |  |  |  |  | The singular subject pronouns are yo (I), tú (informal you), usted (formal you), él (he) and ella (she). The plural subject pronouns are nosotros or nosotras (we), vosotros or vosotras (informal you, used mainly in Spain), ustedes (you), ellos and ellas (they). Spanish often leaves out the subject pronoun because the verb ending shows who is acting, so pronouns are mostly used for clarity, contrast or emphasis. Usted and ustedes mean 'you', but they take the same verb forms as él, ella, ellos and ellas. Use nosotros, vosotros and ellos for all-male or mixed groups, and nosotras, vosotras and ellas for all-female groups. | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | uno | one |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | dos | two |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | tres | three |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | cuatro | four |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | cinco | five |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | seis | six |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | siete | seven |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | ocho | eight |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | nueve | nine |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | diez | ten |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | once | eleven |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | doce | twelve |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | trece | thirteen |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | catorce | fourteen |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | quince | fifteen |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | dieciséis | sixteen |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | diecisiete | seventeen |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | dieciocho | eighteen |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | diecinueve | nineteen |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Words | veinte | twenty |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Phrases | ¿Cuántos libros hay? | How many books are there? |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Phrases | Hay cinco sillas en la sala. | There are five chairs in the room. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Phrases | Quiero dos cafés, por favor. | I want two coffees, please. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Phrases | Son tres euros. | That is three euros. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Phrases | Mi número favorito es el siete. | My favourite number is seven. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Phrases | Necesito diez minutos. | I need ten minutes. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Phrases | El autobús número doce llega ahora. | Bus number twelve is arriving now. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Phrases | Hay veinte personas en la clase. | There are twenty people in the class. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Phrases | Cuatro más cuatro son ocho. | Four plus four is eight. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::04. Numbers one to twenty::Phrases | ¿Me da seis huevos, por favor? | Can I have six eggs, please? |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | lunes | Monday |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | martes | Tuesday |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | miércoles | Wednesday |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | jueves | Thursday |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | viernes | Friday |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | sábado | Saturday |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | domingo | Sunday |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | el día | day |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | la semana | week |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | el fin de semana | weekend |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | hoy | today |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | mañana | tomorrow |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | ayer | yesterday |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | la agenda | diary |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | la cita | appointment |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | la clase | class |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | la reunión | meeting |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | el descanso | rest |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | libre | free |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Words | ocupado | busy |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Phrases | ¿Qué día es hoy? | What day is it today? |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Phrases | Hoy es lunes. | Today is Monday. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Phrases | Mañana es martes. | Tomorrow is Tuesday. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Phrases | Tengamos la reunión el jueves. | Let's have the meeting on Thursday. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Phrases | El viernes estoy libre. | I am free on Friday. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Phrases | Los miércoles voy al gimnasio. | I go to the gym on Wednesdays. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Phrases | ¿Estás ocupado el sábado? | Are you busy on Saturday? |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Phrases | Los domingos descanso en casa. | I rest at home on Sundays. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Phrases | Nos vemos el lunes. | See you on Monday. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Phrases | ¡Buen fin de semana! | Have a good weekend! |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::05. Days of the week::Grammar | Hoy es miércoles. | Today is Wednesday. |  |  |  |  |  |  |  |  | The present forms of the Spanish verb 'to be' used here are soy, eres, es, somos, sois and son. Match the form to the subject: yo soy, tú eres, él, ella or usted es, nosotros somos, vosotros sois, and ellos, ellas or ustedes son. Use this verb to say the day or date, as in 'Hoy es viernes'. Use it also to identify people and things, to describe their usual qualities, and to say what someone's job is or where they are from. To make a negative sentence, put no directly before the verb, as in 'Hoy no es domingo'. | en | es
+Spanish Course A1::05. Days of the week::Grammar | Yo soy de Londres. | I am from London. |  |  |  |  |  |  |  |  | The present forms of the Spanish verb 'to be' used here are soy, eres, es, somos, sois and son. Match the form to the subject: yo soy, tú eres, él, ella or usted es, nosotros somos, vosotros sois, and ellos, ellas or ustedes son. Use this verb to say the day or date, as in 'Hoy es viernes'. Use it also to identify people and things, to describe their usual qualities, and to say what someone's job is or where they are from. To make a negative sentence, put no directly before the verb, as in 'Hoy no es domingo'. | en | es
+Spanish Course A1::05. Days of the week::Grammar | Tú eres muy simpático. | You are very nice. |  |  |  |  |  |  |  |  | The present forms of the Spanish verb 'to be' used here are soy, eres, es, somos, sois and son. Match the form to the subject: yo soy, tú eres, él, ella or usted es, nosotros somos, vosotros sois, and ellos, ellas or ustedes son. Use this verb to say the day or date, as in 'Hoy es viernes'. Use it also to identify people and things, to describe their usual qualities, and to say what someone's job is or where they are from. To make a negative sentence, put no directly before the verb, as in 'Hoy no es domingo'. | en | es
+Spanish Course A1::05. Days of the week::Grammar | Ella es médica. | She is a doctor. |  |  |  |  |  |  |  |  | The present forms of the Spanish verb 'to be' used here are soy, eres, es, somos, sois and son. Match the form to the subject: yo soy, tú eres, él, ella or usted es, nosotros somos, vosotros sois, and ellos, ellas or ustedes son. Use this verb to say the day or date, as in 'Hoy es viernes'. Use it also to identify people and things, to describe their usual qualities, and to say what someone's job is or where they are from. To make a negative sentence, put no directly before the verb, as in 'Hoy no es domingo'. | en | es
+Spanish Course A1::05. Days of the week::Grammar | Nosotros somos compañeros de clase. | We are classmates. |  |  |  |  |  |  |  |  | The present forms of the Spanish verb 'to be' used here are soy, eres, es, somos, sois and son. Match the form to the subject: yo soy, tú eres, él, ella or usted es, nosotros somos, vosotros sois, and ellos, ellas or ustedes son. Use this verb to say the day or date, as in 'Hoy es viernes'. Use it also to identify people and things, to describe their usual qualities, and to say what someone's job is or where they are from. To make a negative sentence, put no directly before the verb, as in 'Hoy no es domingo'. | en | es
+Spanish Course A1::05. Days of the week::Grammar | Vosotros sois de Sevilla. | You are from Seville. |  |  |  |  |  |  |  |  | The present forms of the Spanish verb 'to be' used here are soy, eres, es, somos, sois and son. Match the form to the subject: yo soy, tú eres, él, ella or usted es, nosotros somos, vosotros sois, and ellos, ellas or ustedes son. Use this verb to say the day or date, as in 'Hoy es viernes'. Use it also to identify people and things, to describe their usual qualities, and to say what someone's job is or where they are from. To make a negative sentence, put no directly before the verb, as in 'Hoy no es domingo'. | en | es
+Spanish Course A1::05. Days of the week::Grammar | Los lunes son difíciles. | Mondays are difficult. |  |  |  |  |  |  |  |  | The present forms of the Spanish verb 'to be' used here are soy, eres, es, somos, sois and son. Match the form to the subject: yo soy, tú eres, él, ella or usted es, nosotros somos, vosotros sois, and ellos, ellas or ustedes son. Use this verb to say the day or date, as in 'Hoy es viernes'. Use it also to identify people and things, to describe their usual qualities, and to say what someone's job is or where they are from. To make a negative sentence, put no directly before the verb, as in 'Hoy no es domingo'. | en | es
+Spanish Course A1::05. Days of the week::Grammar | Mañana no es sábado. | Tomorrow is not Saturday. |  |  |  |  |  |  |  |  | The present forms of the Spanish verb 'to be' used here are soy, eres, es, somos, sois and son. Match the form to the subject: yo soy, tú eres, él, ella or usted es, nosotros somos, vosotros sois, and ellos, ellas or ustedes son. Use this verb to say the day or date, as in 'Hoy es viernes'. Use it also to identify people and things, to describe their usual qualities, and to say what someone's job is or where they are from. To make a negative sentence, put no directly before the verb, as in 'Hoy no es domingo'. | en | es
+Spanish Course A1::06. Months of the year::Words | enero | January |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | febrero | February |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | marzo | March |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | abril | April |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | mayo | May |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | junio | June |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | julio | July |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | agosto | August |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | septiembre | September |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | octubre | October |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | noviembre | November |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | diciembre | December |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | el mes | month |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | el calendario | calendar |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | la estación | season |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | la primavera | spring |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | el verano | summer |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | el otoño | autumn |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | el invierno | winter |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Words | las vacaciones | holidays |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Phrases | ¿En qué mes estamos? | What month is it? |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Phrases | Estamos en diciembre. | It is December. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Phrases | Mi cumpleaños es en mayo. | My birthday is in May. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Phrases | ¿Cuándo es tu cumpleaños? | When is your birthday? |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Phrases | En agosto voy a la playa. | In August I go to the beach. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Phrases | Las clases empiezan en septiembre. | Classes start in September. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Phrases | En enero hace mucho frío. | It is very cold in January. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Phrases | Mi mes favorito es abril. | My favourite month is April. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Phrases | Hoy es el dos de marzo. | Today is the second of March. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::06. Months of the year::Phrases | Tenemos vacaciones en julio. | We have holidays in July. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | la hora | hour |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | el reloj | clock |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | el minuto | minute |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | el segundo | second |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | y media | half past |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | y cuarto | quarter past |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | menos cuarto | quarter to |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | en punto | o'clock exactly |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | la madrugada | early hours |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | el mediodía | noon |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | la medianoche | midnight |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | la tarde | afternoon |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | la noche | night |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | temprano | early |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | con retraso | running late |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | antes | before |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | después | after |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | ahora | now |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | empezar | to start |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Words | terminar | to finish |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Phrases | ¿Qué hora es? | What time is it? |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Phrases | Es la una. | It is one o'clock. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Phrases | Son las dos y media. | It is half past two. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Phrases | Son las cinco y cuarto. | It is quarter past five. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Phrases | Son las ocho menos cuarto. | It is quarter to eight. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Phrases | ¿A qué hora empieza la película? | What time does the film start? |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Phrases | La tienda abre a las diez. | The shop opens at ten. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Phrases | El tren sale a las nueve en punto. | The train leaves at nine o'clock sharp. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Phrases | Son las doce del mediodía. | It is twelve noon. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::07. Telling the time::Phrases | Llego en cinco minutos. | I will arrive in five minutes. |  |  |  |  |  |  |  |  |  | en | es
