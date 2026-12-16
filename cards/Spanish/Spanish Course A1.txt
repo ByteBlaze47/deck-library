@@ -59,44 +59,40 @@ Spanish Course A1::02. Introducing yourself::Phrases | Ella es mi amiga Ana. | S
 Spanish Course A1::02. Introducing yourself::Phrases | ¿Cómo te llamas? | What is your name? |  |  |  |  |  |  |  |  |  | en | es
 Spanish Course A1::02. Introducing yourself::Phrases | ¿De dónde eres? | Where are you from? |  |  |  |  |  |  |  |  |  | en | es
 Spanish Course A1::02. Introducing yourself::Phrases | Mucho gusto en conocerte. | Nice to meet you. |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | la dirección | address |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | el teléfono | telephone |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | el correo electrónico | email |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | el código postal | postcode |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | la calle | street |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | el barrio | neighbourhood |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | la firma | signature |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | el formulario | form |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | el pasaporte | passport |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | el documento | document |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | el idioma | language |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | el trabajo | job |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | la profesión | profession |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | soltero | single (not married) |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | casado | married |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | la fecha de nacimiento | date of birth |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | el lugar de nacimiento | place of birth |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | el apodo | nickname |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | el piso | flat |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | el estado civil | marital status |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | ¿Cuál es tu dirección? | What is your address? |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Este es mi número de teléfono. | This is my phone number. |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | ¿Cuál es tu correo electrónico? | What is your email? |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | ¿Dónde trabajas? | Where do you work? |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Yo trabajo en un hospital. | I work in a hospital. |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | ¿Qué idiomas hablas? | Which languages do you speak? |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Hablo inglés y un poco de español. | I speak English and a little Spanish. |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Estoy casado. | I am married. |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Aquí está mi pasaporte. | Here is my passport. |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Firme aquí, por favor. | Sign here, please. |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Grammar | Yo hablo español. | I speak Spanish. |  |  |  |  |  |  |  |  | The singular subject pronouns are yo (I), tú (informal you), usted (formal you), él (he) and ella (she). The plural subject pronouns are nosotros or nosotras (we), vosotros or vosotras (informal you, used mainly in Spain), ustedes (you), ellos and ellas (they). Spanish often leaves out the subject pronoun because the verb ending shows who is acting, so pronouns are mostly used for clarity, contrast or emphasis. Usted and ustedes mean 'you', but they take the same verb forms as él, ella, ellos and ellas. Use nosotros, vosotros and ellos for all-male or mixed groups, and nosotras, vosotras and ellas for all-female groups. | en | es
-Spanish Course A1::03. Personal details::Grammar | Tú trabajas en un banco. | You work in a bank. |  |  |  |  |  |  |  |  | The singular subject pronouns are yo (I), tú (informal you), usted (formal you), él (he) and ella (she). The plural subject pronouns are nosotros or nosotras (we), vosotros or vosotras (informal you, used mainly in Spain), ustedes (you), ellos and ellas (they). Spanish often leaves out the subject pronoun because the verb ending shows who is acting, so pronouns are mostly used for clarity, contrast or emphasis. Usted and ustedes mean 'you', but they take the same verb forms as él, ella, ellos and ellas. Use nosotros, vosotros and ellos for all-male or mixed groups, and nosotras, vosotras and ellas for all-female groups. | en | es
-Spanish Course A1::03. Personal details::Grammar | Él está casado. | He is married. |  |  |  |  |  |  |  |  | The singular subject pronouns are yo (I), tú (informal you), usted (formal you), él (he) and ella (she). The plural subject pronouns are nosotros or nosotras (we), vosotros or vosotras (informal you, used mainly in Spain), ustedes (you), ellos and ellas (they). Spanish often leaves out the subject pronoun because the verb ending shows who is acting, so pronouns are mostly used for clarity, contrast or emphasis. Usted and ustedes mean 'you', but they take the same verb forms as él, ella, ellos and ellas. Use nosotros, vosotros and ellos for all-male or mixed groups, and nosotras, vosotras and ellas for all-female groups. | en | es
-Spanish Course A1::03. Personal details::Grammar | Ella habla inglés. | She speaks English. |  |  |  |  |  |  |  |  | The singular subject pronouns are yo (I), tú (informal you), usted (formal you), él (he) and ella (she). The plural subject pronouns are nosotros or nosotras (we), vosotros or vosotras (informal you, used mainly in Spain), ustedes (you), ellos and ellas (they). Spanish often leaves out the subject pronoun because the verb ending shows who is acting, so pronouns are mostly used for clarity, contrast or emphasis. Usted and ustedes mean 'you', but they take the same verb forms as él, ella, ellos and ellas. Use nosotros, vosotros and ellos for all-male or mixed groups, and nosotras, vosotras and ellas for all-female groups. | en | es
-Spanish Course A1::03. Personal details::Grammar | Usted firma aquí. | You sign here. |  |  |  |  |  |  |  |  | The singular subject pronouns are yo (I), tú (informal you), usted (formal you), él (he) and ella (she). The plural subject pronouns are nosotros or nosotras (we), vosotros or vosotras (informal you, used mainly in Spain), ustedes (you), ellos and ellas (they). Spanish often leaves out the subject pronoun because the verb ending shows who is acting, so pronouns are mostly used for clarity, contrast or emphasis. Usted and ustedes mean 'you', but they take the same verb forms as él, ella, ellos and ellas. Use nosotros, vosotros and ellos for all-male or mixed groups, and nosotras, vosotras and ellas for all-female groups. | en | es
-Spanish Course A1::03. Personal details::Grammar | Nosotros estudiamos español. | We study Spanish. |  |  |  |  |  |  |  |  | The singular subject pronouns are yo (I), tú (informal you), usted (formal you), él (he) and ella (she). The plural subject pronouns are nosotros or nosotras (we), vosotros or vosotras (informal you, used mainly in Spain), ustedes (you), ellos and ellas (they). Spanish often leaves out the subject pronoun because the verb ending shows who is acting, so pronouns are mostly used for clarity, contrast or emphasis. Usted and ustedes mean 'you', but they take the same verb forms as él, ella, ellos and ellas. Use nosotros, vosotros and ellos for all-male or mixed groups, and nosotras, vosotras and ellas for all-female groups. | en | es
-Spanish Course A1::03. Personal details::Grammar | Ellas trabajan en una tienda. | They work in a shop. |  |  |  |  |  |  |  |  | The singular subject pronouns are yo (I), tú (informal you), usted (formal you), él (he) and ella (she). The plural subject pronouns are nosotros or nosotras (we), vosotros or vosotras (informal you, used mainly in Spain), ustedes (you), ellos and ellas (they). Spanish often leaves out the subject pronoun because the verb ending shows who is acting, so pronouns are mostly used for clarity, contrast or emphasis. Usted and ustedes mean 'you', but they take the same verb forms as él, ella, ellos and ellas. Use nosotros, vosotros and ellos for all-male or mixed groups, and nosotras, vosotras and ellas for all-female groups. | en | es
-Spanish Course A1::03. Personal details::Grammar | ¿Ustedes hablan francés? | Do you speak French? |  |  |  |  |  |  |  |  | The singular subject pronouns are yo (I), tú (informal you), usted (formal you), él (he) and ella (she). The plural subject pronouns are nosotros or nosotras (we), vosotros or vosotras (informal you, used mainly in Spain), ustedes (you), ellos and ellas (they). Spanish often leaves out the subject pronoun because the verb ending shows who is acting, so pronouns are mostly used for clarity, contrast or emphasis. Usted and ustedes mean 'you', but they take the same verb forms as él, ella, ellos and ellas. Use nosotros, vosotros and ellos for all-male or mixed groups, and nosotras, vosotras and ellas for all-female groups. | en | es
+Spanish Course A1::03. Personal details::Words | casa | house |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | trabajo | job |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | correo | mail |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | teléfono | phone |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | dirección | address |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | ocupación | occupation |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | pasatiempo | hobby |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | color | color |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | comida | food |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | bebida | drink |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | ropa | clothing |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | vehículo | vehicle |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | idioma | language |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | estrella | star |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | animal | animal |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | libro | book |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | música | music |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | película | movie |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | deporte | sport |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Words | café | coffee |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Yo soy estudiante. | I am a student. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Tú eres mi vecino. | You are my neighbor. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Él es ingeniero. | He is an engineer. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Ella es doctora. | She is a doctor. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Nosotros somos amigos. | We are friends (masc.). |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Nosotras somos amigas. | We are friends (fem.). |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Vosotros sois de Madrid. | You (pl., masc.) are from Madrid. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Vosotras sois de Sevilla. | You (pl., fem.) are from Sevilla. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Ellos son profesores. | They are teachers (masc.). |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Ellas son enfermeras. | They are nurses (fem.). |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Usted es cliente. | You (formal) are a client. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Ustedes son clientes. | You (plural formal) are clients. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Yo tengo veinte años. | I am twenty years old. |  |  |  |  |  |  |  |  |  | en | es
+Spanish Course A1::03. Personal details::Phrases | Tú tienes una mascota. | You have a pet. |  |  |  |  |  |  |  |  |  | en | es
 Spanish Course A1::04. Numbers one to twenty::Words | uno | one |  |  |  |  |  |  |  |  |  | en | es
 Spanish Course A1::04. Numbers one to twenty::Words | dos | two |  |  |  |  |  |  |  |  |  | en | es
 Spanish Course A1::04. Numbers one to twenty::Words | tres | three |  |  |  |  |  |  |  |  |  | en | es
@@ -157,14 +153,6 @@ Spanish Course A1::05. Days of the week::Phrases | ¿Estás ocupado el sábado? 
 Spanish Course A1::05. Days of the week::Phrases | Los domingos descanso en casa. | I rest at home on Sundays. |  |  |  |  |  |  |  |  |  | en | es
 Spanish Course A1::05. Days of the week::Phrases | Nos vemos el lunes. | See you on Monday. |  |  |  |  |  |  |  |  |  | en | es
 Spanish Course A1::05. Days of the week::Phrases | ¡Buen fin de semana! | Have a good weekend! |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::05. Days of the week::Grammar | Hoy es miércoles. | Today is Wednesday. |  |  |  |  |  |  |  |  | The present forms of the Spanish verb 'to be' used here are soy, eres, es, somos, sois and son. Match the form to the subject: yo soy, tú eres, él, ella or usted es, nosotros somos, vosotros sois, and ellos, ellas or ustedes son. Use this verb to say the day or date, as in 'Hoy es viernes'. Use it also to identify people and things, to describe their usual qualities, and to say what someone's job is or where they are from. To make a negative sentence, put no directly before the verb, as in 'Hoy no es domingo'. | en | es
-Spanish Course A1::05. Days of the week::Grammar | Yo soy de Londres. | I am from London. |  |  |  |  |  |  |  |  | The present forms of the Spanish verb 'to be' used here are soy, eres, es, somos, sois and son. Match the form to the subject: yo soy, tú eres, él, ella or usted es, nosotros somos, vosotros sois, and ellos, ellas or ustedes son. Use this verb to say the day or date, as in 'Hoy es viernes'. Use it also to identify people and things, to describe their usual qualities, and to say what someone's job is or where they are from. To make a negative sentence, put no directly before the verb, as in 'Hoy no es domingo'. | en | es
-Spanish Course A1::05. Days of the week::Grammar | Tú eres muy simpático. | You are very nice. |  |  |  |  |  |  |  |  | The present forms of the Spanish verb 'to be' used here are soy, eres, es, somos, sois and son. Match the form to the subject: yo soy, tú eres, él, ella or usted es, nosotros somos, vosotros sois, and ellos, ellas or ustedes son. Use this verb to say the day or date, as in 'Hoy es viernes'. Use it also to identify people and things, to describe their usual qualities, and to say what someone's job is or where they are from. To make a negative sentence, put no directly before the verb, as in 'Hoy no es domingo'. | en | es
-Spanish Course A1::05. Days of the week::Grammar | Ella es médica. | She is a doctor. |  |  |  |  |  |  |  |  | The present forms of the Spanish verb 'to be' used here are soy, eres, es, somos, sois and son. Match the form to the subject: yo soy, tú eres, él, ella or usted es, nosotros somos, vosotros sois, and ellos, ellas or ustedes son. Use this verb to say the day or date, as in 'Hoy es viernes'. Use it also to identify people and things, to describe their usual qualities, and to say what someone's job is or where they are from. To make a negative sentence, put no directly before the verb, as in 'Hoy no es domingo'. | en | es
-Spanish Course A1::05. Days of the week::Grammar | Nosotros somos compañeros de clase. | We are classmates. |  |  |  |  |  |  |  |  | The present forms of the Spanish verb 'to be' used here are soy, eres, es, somos, sois and son. Match the form to the subject: yo soy, tú eres, él, ella or usted es, nosotros somos, vosotros sois, and ellos, ellas or ustedes son. Use this verb to say the day or date, as in 'Hoy es viernes'. Use it also to identify people and things, to describe their usual qualities, and to say what someone's job is or where they are from. To make a negative sentence, put no directly before the verb, as in 'Hoy no es domingo'. | en | es
-Spanish Course A1::05. Days of the week::Grammar | Vosotros sois de Sevilla. | You are from Seville. |  |  |  |  |  |  |  |  | The present forms of the Spanish verb 'to be' used here are soy, eres, es, somos, sois and son. Match the form to the subject: yo soy, tú eres, él, ella or usted es, nosotros somos, vosotros sois, and ellos, ellas or ustedes son. Use this verb to say the day or date, as in 'Hoy es viernes'. Use it also to identify people and things, to describe their usual qualities, and to say what someone's job is or where they are from. To make a negative sentence, put no directly before the verb, as in 'Hoy no es domingo'. | en | es
-Spanish Course A1::05. Days of the week::Grammar | Los lunes son difíciles. | Mondays are difficult. |  |  |  |  |  |  |  |  | The present forms of the Spanish verb 'to be' used here are soy, eres, es, somos, sois and son. Match the form to the subject: yo soy, tú eres, él, ella or usted es, nosotros somos, vosotros sois, and ellos, ellas or ustedes son. Use this verb to say the day or date, as in 'Hoy es viernes'. Use it also to identify people and things, to describe their usual qualities, and to say what someone's job is or where they are from. To make a negative sentence, put no directly before the verb, as in 'Hoy no es domingo'. | en | es
-Spanish Course A1::05. Days of the week::Grammar | Mañana no es sábado. | Tomorrow is not Saturday. |  |  |  |  |  |  |  |  | The present forms of the Spanish verb 'to be' used here are soy, eres, es, somos, sois and son. Match the form to the subject: yo soy, tú eres, él, ella or usted es, nosotros somos, vosotros sois, and ellos, ellas or ustedes son. Use this verb to say the day or date, as in 'Hoy es viernes'. Use it also to identify people and things, to describe their usual qualities, and to say what someone's job is or where they are from. To make a negative sentence, put no directly before the verb, as in 'Hoy no es domingo'. | en | es
 Spanish Course A1::06. Months of the year::Words | enero | January |  |  |  |  |  |  |  |  |  | en | es
 Spanish Course A1::06. Months of the year::Words | febrero | February |  |  |  |  |  |  |  |  |  | en | es
 Spanish Course A1::06. Months of the year::Words | marzo | March |  |  |  |  |  |  |  |  |  | en | es
@@ -225,37 +213,3 @@ Spanish Course A1::07. Telling the time::Phrases | La tienda abre a las diez. | 
 Spanish Course A1::07. Telling the time::Phrases | El tren sale a las nueve en punto. | The train leaves at nine o'clock sharp. |  |  |  |  |  |  |  |  |  | en | es
 Spanish Course A1::07. Telling the time::Phrases | Son las doce del mediodía. | It is twelve noon. |  |  |  |  |  |  |  |  |  | en | es
 Spanish Course A1::07. Telling the time::Phrases | Llego en cinco minutos. | I will arrive in five minutes. |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | casa | house |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | trabajo | job |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | correo | mail |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | teléfono | phone |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | dirección | address |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | ocupación | occupation |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | pasatiempo | hobby |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | color | color |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | comida | food |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | bebida | drink |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | ropa | clothing |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | vehículo | vehicle |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | idioma | language |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | estrella | star |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | animal | animal |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | libro | book |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | música | music |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | película | movie |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | deporte | sport |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Words | café | coffee |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Yo soy estudiante. | I am a student. |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Tú eres mi vecino. | You are my neighbor. |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Él es ingeniero. | He is an engineer. |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Ella es doctora. | She is a doctor. |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Nosotros somos amigos. | We are friends (masc.). |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Nosotras somos amigas. | We are friends (fem.). |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Vosotros sois de Madrid. | You (pl., masc.) are from Madrid. |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Vosotras sois de Sevilla. | You (pl., fem.) are from Sevilla. |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Ellos son profesores. | They are teachers (masc.). |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Ellas son enfermeras. | They are nurses (fem.). |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Usted es cliente. | You (formal) are a client. |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Ustedes son clientes. | You (plural formal) are clients. |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Yo tengo veinte años. | I am twenty years old. |  |  |  |  |  |  |  |  |  | en | es
-Spanish Course A1::03. Personal details::Phrases | Tú tienes una mascota. | You have a pet. |  |  |  |  |  |  |  |  |  | en | es
