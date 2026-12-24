@@ -1,0 +1,98 @@
+#lang: ar -> en
+English Course A1::01. التحيات الأساسية::Words | hello | مرحبا |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | hi | أهلا |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | good morning | صباح الخير |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | good afternoon | مساء الخير |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | good night | تصبح على خير |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | goodbye | وداعا |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | bye | مع السلامة |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | please | من فضلك |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | thank you | شكرا لك |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | thanks | شكرا |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | welcome | أهلا وسهلا |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | sorry | آسف |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | excuse me | اعذرني |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | yes | نعم |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | no | لا |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | how | كيف |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | are | تكون |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | you | أنت |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Words | fine | بخير |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Phrases | Hello, how are you? | مرحبا، كيف حالك؟ |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Phrases | Good morning, everyone. | صباح الخير للجميع. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Phrases | Hi, nice to meet you. | أهلا، سررت بلقائك. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Phrases | Thank you very much. | شكرا جزيلا. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Phrases | You are welcome. | على الرحب والسعة. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Phrases | Goodbye, see you later. | وداعا، أراك لاحقا. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Phrases | Excuse me, please. | اعذرني من فضلك. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Phrases | I am fine, thanks. | أنا بخير، شكرا. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Phrases | Good evening, sir. | مساء الخير يا سيدي. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::01. التحيات الأساسية::Phrases | Sorry, I am late. | آسف، أنا متأخر. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | name | اسم |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | my | لي |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | is | هو |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | I | أنا |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | am | أكون |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | from | من |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | city | مدينة |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | country | بلد |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | student | طالب |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | teacher | معلم |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | work | عمل |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | live | أسكن |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | years | سنوات |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | old | عمر |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | friend | صديق |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | meet | ألتقي |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | nice | لطيف |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | to | إلى |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | this | هذا |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Words | introduce | أقدم |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Phrases | My name is Anna. | اسمي آنا. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Phrases | I am from Egypt. | أنا من مصر. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Phrases | I live in Cairo. | أسكن في القاهرة. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Phrases | I am a student. | أنا طالب. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Phrases | Nice to meet you. | سررت بلقائك. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Phrases | How old are you? | كم عمرك؟ |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Phrases | I am twenty years old. | عمري عشرون سنة. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Phrases | This is my friend. | هذا صديقي. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Phrases | Where are you from? | من أين أنت؟ |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::02. تقديم النفس::Phrases | I work as a teacher. | أعمل كمعلم. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | one | واحد |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | two | اثنان |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | three | ثلاثة |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | four | أربعة |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | five | خمسة |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | six | ستة |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | seven | سبعة |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | eight | ثمانية |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | nine | تسعة |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | ten | عشرة |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | eleven | أحد عشر |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | twelve | اثنا عشر |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | thirteen | ثلاثة عشر |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | fourteen | أربعة عشر |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | fifteen | خمسة عشر |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | sixteen | ستة عشر |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | seventeen | سبعة عشر |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | eighteen | ثمانية عشر |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | nineteen | تسعة عشر |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Words | twenty | عشرون |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Phrases | I have one book. | لدي كتاب واحد. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Phrases | There are two cats. | هناك قطتان. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Phrases | She is three years old. | عمرها ثلاث سنوات. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Phrases | We need four chairs. | نحتاج أربعة كراسي. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Phrases | He has five apples. | لديه خمسة تفاحات. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Phrases | Count from one to ten. | عد من واحد إلى عشرة. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Phrases | I am sixteen years old. | عمري ستة عشر سنة. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Phrases | There are twenty students. | هناك عشرون طالبا. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Phrases | Give me three pens. | أعطني ثلاثة أقلام. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Phrases | We live on floor twelve. | نسكن في الطابق الثاني عشر. |  |  |  |  |  |  |  |  |  | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Grammar | I am a student. | أنا طالب. |  |  |  |  |  |  |  |  | الضمائر الشخصية في الإنجليزية هي: I, you, he, she, it, we, they. نستخدم I للشخص المتكلم المفرد. نستخدم you للمخاطب مفردا أو جمعا. نستخدم he للذكر الغائب و she للأنثى الغائبة. نستخدم we للمتكلم الجمع و they للغائبين الجمع. | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Grammar | You are my friend. | أنت صديقي. |  |  |  |  |  |  |  |  | الضمائر الشخصية في الإنجليزية هي: I, you, he, she, it, we, they. نستخدم I للشخص المتكلم المفرد. نستخدم you للمخاطب مفردا أو جمعا. نستخدم he للذكر الغائب و she للأنثى الغائبة. نستخدم we للمتكلم الجمع و they للغائبين الجمع. | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Grammar | He is from Egypt. | هو من مصر. |  |  |  |  |  |  |  |  | الضمائر الشخصية في الإنجليزية هي: I, you, he, she, it, we, they. نستخدم I للشخص المتكلم المفرد. نستخدم you للمخاطب مفردا أو جمعا. نستخدم he للذكر الغائب و she للأنثى الغائبة. نستخدم we للمتكلم الجمع و they للغائبين الجمع. | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Grammar | She is a teacher. | هي معلمة. |  |  |  |  |  |  |  |  | الضمائر الشخصية في الإنجليزية هي: I, you, he, she, it, we, they. نستخدم I للشخص المتكلم المفرد. نستخدم you للمخاطب مفردا أو جمعا. نستخدم he للذكر الغائب و she للأنثى الغائبة. نستخدم we للمتكلم الجمع و they للغائبين الجمع. | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Grammar | It is a book. | إنه كتاب. |  |  |  |  |  |  |  |  | الضمائر الشخصية في الإنجليزية هي: I, you, he, she, it, we, they. نستخدم I للشخص المتكلم المفرد. نستخدم you للمخاطب مفردا أو جمعا. نستخدم he للذكر الغائب و she للأنثى الغائبة. نستخدم we للمتكلم الجمع و they للغائبين الجمع. | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Grammar | We are happy. | نحن سعداء. |  |  |  |  |  |  |  |  | الضمائر الشخصية في الإنجليزية هي: I, you, he, she, it, we, they. نستخدم I للشخص المتكلم المفرد. نستخدم you للمخاطب مفردا أو جمعا. نستخدم he للذكر الغائب و she للأنثى الغائبة. نستخدم we للمتكلم الجمع و they للغائبين الجمع. | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Grammar | They are students. | هم طلاب. |  |  |  |  |  |  |  |  | الضمائر الشخصية في الإنجليزية هي: I, you, he, she, it, we, they. نستخدم I للشخص المتكلم المفرد. نستخدم you للمخاطب مفردا أو جمعا. نستخدم he للذكر الغائب و she للأنثى الغائبة. نستخدم we للمتكلم الجمع و they للغائبين الجمع. | ar | en
+English Course A1::03. الأرقام من واحد لعشرين::Grammar | I have two brothers. | لدي أخوان. |  |  |  |  |  |  |  |  | الضمائر الشخصية في الإنجليزية هي: I, you, he, she, it, we, they. نستخدم I للشخص المتكلم المفرد. نستخدم you للمخاطب مفردا أو جمعا. نستخدم he للذكر الغائب و she للأنثى الغائبة. نستخدم we للمتكلم الجمع و they للغائبين الجمع. | ar | en
