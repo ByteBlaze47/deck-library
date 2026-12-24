@@ -687,6 +687,12 @@
       "size": 25488,
       "audio_url": "audio/Spanish/Spanish Course A1.zip",
       "audio_size": 3054536
+    },
+    {
+      "path": "cards/English/English Course A1.txt",
+      "name": "English Course A1.txt",
+      "category": "English",
+      "size": 15796
     }
   ],
   "dialogues": [
