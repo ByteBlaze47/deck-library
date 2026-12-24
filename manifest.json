@@ -2661,6 +2661,40 @@
       "courseCreated": 1795063529520,
       "order": 15,
       "createdAt": 1795063529480
+    },
+    {
+      "id": "dl_mwl4wsli04qw2",
+      "title": "Meeting for the first time",
+      "path": "dialogues/dl_mwl4wsli04qw2.json",
+      "size": 1474,
+      "updatedAt": 1794946683106,
+      "lines": 5,
+      "level": "",
+      "course": "A1",
+      "toLang": "English",
+      "targetLanguage": "en-US",
+      "courseId": "dl_mwl4wsm9rw23m",
+      "coursePos": null,
+      "courseCreated": 1794946683105,
+      "order": 1,
+      "createdAt": 1794946683078
+    },
+    {
+      "id": "dl_mwl4wsljph4cz",
+      "title": "Spelling a name",
+      "path": "dialogues/dl_mwl4wsljph4cz.json",
+      "size": 1241,
+      "updatedAt": 1794946683106,
+      "lines": 5,
+      "level": "",
+      "course": "A1",
+      "toLang": "English",
+      "targetLanguage": "en-US",
+      "courseId": "dl_mwl4wsm9rw23m",
+      "coursePos": null,
+      "courseCreated": 1794946683105,
+      "order": 2,
+      "createdAt": 1794946683079
     }
   ]
 }
