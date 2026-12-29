@@ -694,7 +694,9 @@
       "path": "cards/Japanese/N5/28- Dense lexical clusters (compound nouns, common collocations).txt",
       "name": "28- Dense lexical clusters (compound nouns, common collocations).txt",
       "category": "Japanese/N5",
-      "size": 11821
+      "size": 11821,
+      "audio_url": "audio/Japanese/N5/28- Dense lexical clusters (compound nouns, common collocations).zip",
+      "audio_size": 2404030
     }
   ],
   "dialogues": [
