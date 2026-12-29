@@ -609,6 +609,12 @@
       "size": 10165,
       "audio_url": "audio/Japanese/N5/17- Sequence & temporal relations.zip",
       "audio_size": 2725383
+    },
+    {
+      "path": "cards/Japanese/N5/18- Location & Spatial Relations (Detailed).txt",
+      "name": "18- Location & Spatial Relations (Detailed).txt",
+      "category": "Japanese/N5",
+      "size": 9769
     }
   ],
   "dialogues": [
