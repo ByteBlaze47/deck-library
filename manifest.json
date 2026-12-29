@@ -638,7 +638,9 @@
       "path": "cards/Japanese/N5/21- Health, Body & Simple Symptoms.txt",
       "name": "21- Health, Body & Simple Symptoms.txt",
       "category": "Japanese/N5",
-      "size": 7496
+      "size": 7496,
+      "audio_url": "audio/Japanese/N5/21- Health, Body & Simple Symptoms.zip",
+      "audio_size": 1586624
     }
   ],
   "dialogues": [
