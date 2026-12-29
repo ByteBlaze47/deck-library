@@ -529,6 +529,12 @@
       "size": 8819,
       "audio_url": "audio/Japanese/N5/7- Preferences & simple descriptions.zip",
       "audio_size": 1887140
+    },
+    {
+      "path": "cards/Japanese/N5/8- Food, shopping & ordering.txt",
+      "name": "8- Food, shopping & ordering.txt",
+      "category": "Japanese/N5",
+      "size": 7777
     }
   ],
   "dialogues": [
