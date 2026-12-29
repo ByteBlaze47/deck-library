@@ -505,6 +505,13 @@
       "name": "8- Food, shopping & ordering.txt",
       "category": "Japanese/N5",
       "size": 7777
+    },
+    {
+      "path": "cards/Japanese/N5/9- Weather, seasons & simple states.txt",
+      "name": "9- Weather, seasons & simple states.txt",
+      "category": "Japanese/N5",
+      "audio_url": "audio/Japanese/N5/9- Weather, seasons & simple states.zip",
+      "audio_size": 1677354
     }
   ],
   "dialogues": [
