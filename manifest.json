@@ -662,7 +662,9 @@
       "path": "cards/Japanese/N5/24- Inviting, Accepting & Declining.txt",
       "name": "24- Inviting, Accepting & Declining.txt",
       "category": "Japanese/N5",
-      "size": 8306
+      "size": 8306,
+      "audio_url": "audio/Japanese/N5/24- Inviting, Accepting & Declining.zip",
+      "audio_size": 1905010
     }
   ],
   "dialogues": [
