@@ -598,7 +598,9 @@
       "path": "cards/Japanese/N5/16- Reasons & causes.txt",
       "name": "16- Reasons & causes.txt",
       "category": "Japanese/N5",
-      "size": 9537
+      "size": 9537,
+      "audio_url": "audio/Japanese/N5/16- Reasons & causes.zip",
+      "audio_size": 2563942
     }
   ],
   "dialogues": [
