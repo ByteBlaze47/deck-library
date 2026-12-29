@@ -697,6 +697,12 @@
       "size": 11821,
       "audio_url": "audio/Japanese/N5/28- Dense lexical clusters (compound nouns, common collocations).zip",
       "audio_size": 2404030
+    },
+    {
+      "path": "cards/Japanese/N5/29- Discourse connectors & short narratives.txt",
+      "name": "29- Discourse connectors & short narratives.txt",
+      "category": "Japanese/N5",
+      "size": 15288
     }
   ],
   "dialogues": [
