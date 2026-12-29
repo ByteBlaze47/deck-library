@@ -606,7 +606,9 @@
       "path": "cards/Japanese/N5/17- Sequence & temporal relations.txt",
       "name": "17- Sequence & temporal relations.txt",
       "category": "Japanese/N5",
-      "size": 10165
+      "size": 10165,
+      "audio_url": "audio/Japanese/N5/17- Sequence & temporal relations.zip",
+      "audio_size": 2725383
     }
   ],
   "dialogues": [
