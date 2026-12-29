@@ -710,7 +710,9 @@
       "path": "cards/Japanese/N5/30- Reading-style long sentences & parsing.txt",
       "name": "30- Reading-style long sentences & parsing.txt",
       "category": "Japanese/N5",
-      "size": 21823
+      "size": 21823,
+      "audio_url": "audio/Japanese/N5/30- Reading-style long sentences & parsing.zip",
+      "audio_size": 5308735
     }
   ],
   "dialogues": [
