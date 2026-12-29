@@ -566,7 +566,9 @@
       "path": "cards/Japanese/N5/12- Ability & potential.txt",
       "name": "12- Ability & potential.txt",
       "category": "Japanese/N5",
-      "size": 6851
+      "size": 6851,
+      "audio_url": "audio/Japanese/N5/12- Ability & potential.zip",
+      "audio_size": 1600835
     }
   ],
   "dialogues": [
