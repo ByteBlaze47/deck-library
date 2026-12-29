@@ -534,7 +534,9 @@
       "path": "cards/Japanese/N5/8- Food, shopping & ordering.txt",
       "name": "8- Food, shopping & ordering.txt",
       "category": "Japanese/N5",
-      "size": 7777
+      "size": 7777,
+      "audio_url": "audio/Japanese/N5/8- Food, shopping & ordering.zip",
+      "audio_size": 1687128
     }
   ],
   "dialogues": [
