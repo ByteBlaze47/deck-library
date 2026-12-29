@@ -633,6 +633,12 @@
       "size": 9009,
       "audio_url": "audio/Japanese/N5/20- Shopping, Prices & Transactions.zip",
       "audio_size": 1860227
+    },
+    {
+      "path": "cards/Japanese/N5/21- Health, Body & Simple Symptoms.txt",
+      "name": "21- Health, Body & Simple Symptoms.txt",
+      "category": "Japanese/N5",
+      "size": 7496
     }
   ],
   "dialogues": [
