@@ -585,6 +585,12 @@
       "size": 9270,
       "audio_url": "audio/Japanese/N5/14- Permission, prohibition & obligation.zip",
       "audio_size": 2052672
+    },
+    {
+      "path": "cards/Japanese/N5/15- Advice & recommendations.txt",
+      "name": "15- Advice & recommendations.txt",
+      "category": "Japanese/N5",
+      "size": 7843
     }
   ],
   "dialogues": [
