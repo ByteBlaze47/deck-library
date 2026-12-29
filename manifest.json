@@ -545,6 +545,12 @@
       "size": 7020,
       "audio_url": "audio/Japanese/N5/9- Weather, seasons & simple states.zip",
       "audio_size": 1677354
+    },
+    {
+      "path": "cards/Japanese/N5/10- Daily actions & progressive aspect.txt",
+      "name": "10- Daily actions & progressive aspect.txt",
+      "category": "Japanese/N5",
+      "size": 9200
     }
   ],
   "dialogues": [
