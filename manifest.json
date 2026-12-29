@@ -494,7 +494,9 @@
       "path": "cards/Japanese/N5/2- Everyday objects & pointing (koresoreare, locations).txt",
       "name": "2- Everyday objects & pointing (koresoreare, locations).txt",
       "category": "Japanese/N5",
-      "size": 8002
+      "size": 8002,
+      "audio_url": "audio/Japanese/N5/2- Everyday objects & pointing (koresoreare, locations).zip",
+      "audio_size": 1549422
     }
   ],
   "dialogues": [
