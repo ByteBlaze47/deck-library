@@ -489,6 +489,12 @@
       "size": 7964,
       "audio_url": "audio/Japanese/N5/1- Self-introduction & basic identity.zip",
       "audio_size": 1675430
+    },
+    {
+      "path": "cards/Japanese/N5/2- Everyday objects & pointing (koresoreare, locations).txt",
+      "name": "2- Everyday objects & pointing (koresoreare, locations).txt",
+      "category": "Japanese/N5",
+      "size": 8002
     }
   ],
   "dialogues": [
