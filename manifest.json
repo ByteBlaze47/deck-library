@@ -526,7 +526,9 @@
       "path": "cards/Japanese/N5/7- Preferences & simple descriptions.txt",
       "name": "7- Preferences & simple descriptions.txt",
       "category": "Japanese/N5",
-      "size": 8819
+      "size": 8819,
+      "audio_url": "audio/Japanese/N5/7- Preferences & simple descriptions.zip",
+      "audio_size": 1887140
     }
   ],
   "dialogues": [
