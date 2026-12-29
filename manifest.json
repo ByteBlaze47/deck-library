@@ -630,7 +630,9 @@
       "path": "cards/Japanese/N5/20- Shopping, Prices & Transactions.txt",
       "name": "20- Shopping, Prices & Transactions.txt",
       "category": "Japanese/N5",
-      "size": 9009
+      "size": 9009,
+      "audio_url": "audio/Japanese/N5/20- Shopping, Prices & Transactions.zip",
+      "audio_size": 1860227
     }
   ],
   "dialogues": [
