@@ -497,6 +497,12 @@
       "size": 8002,
       "audio_url": "audio/Japanese/N5/2- Everyday objects & pointing (koresoreare, locations).zip",
       "audio_size": 1549422
+    },
+    {
+      "path": "cards/Japanese/N5/4- Daily routine & time expressions (clock time, days of week).txt",
+      "name": "4- Daily routine & time expressions (clock time, days of week).txt",
+      "category": "Japanese/N5",
+      "size": 11399
     }
   ],
   "dialogues": [
